@@ -1,0 +1,13 @@
+version: 0.2  # 1st line
+
+phases:
+  install:    # Phase 1
+    runtime-versions:
+      nodejs: 18
+  build:      # Phase 2
+    commands:
+      - echo "Starting the build phase..."
+      - echo "<html><body><h1>Build Successful</h1></body></html>" > index.html
+artifacts:
+  files:
+    - index.html
