@@ -1,0 +1,23 @@
+version: 0.2
+
+phases:
+  install:
+    if-optimizations: true
+    runtime-versions:
+      nodejs: 18 # Language engine that need to be spin up for the build process
+    commands:
+      - echo "Installing dependencies..."
+      - npm install
+  pre_build:
+    commands:
+      - echo "Running unit tests..."
+      - npm test
+  build:
+    commands:
+      - echo "Building the application..."
+      - npm run build
+artifacts:
+  files:
+    - 'dist/**/*'
+    - 'package.json'
+  name: MyProjectBuild-$(date +%Y-%m-%d)
