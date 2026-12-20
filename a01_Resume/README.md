@@ -98,7 +98,19 @@ CExperience with the software development lifecycle and programming/scripting.
 
 - > **Projects**
   - Creating from scratch or upgrading existing fully functional automated Pipeline by connecting a GitHub/Bitbucket Repository through CodeConnection and configuring a CodeBuild project to process source code
-    - Tools: AWS CodePipeline, AWS CodeConnections, and AWS CodeBuild, GitHub
+  - Implement a custom buildspec.yml file in AWS CodeBuild that automate the process of installing software dependencies, executing build commands, and safely publishing the result files as artifacts.
+  - Configuring AWS build code by referenciong a secrets from AWS secret manager and the parameters from systems manager parameter store by ensuring to never hard code sensitive values in the source control systems 
+  - Using multiple AWS accounts as ultimate way to compartmentalize my infrastructure and protect my critical assets. keeping production in its own account to ensure that a mistake in the development environment has zero physical way to impact live customers
+  - Tools: 
+    - AWS CodePipeline, 
+    - AWS CodeConnections, 
+    - AWS CodeBuild, 
+    - GitHub
+    - Linux: Amazon Linux OS
+    - AWS System Manager
+    - AWS Secret Manager
+    - AWS IAM Roles
+  > ---------------------
   - AWS Playground
   - AWS DevOps Sandbox
   - Create a Scalable Website That Uses an Elastic Load Balancer [Guided]
