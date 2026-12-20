@@ -1,0 +1,14 @@
+version: 0.2
+
+env:
+  parameter-store:
+    MY_API_URI: "/ca01meridian01sm/api_url"
+  secrets-manager:
+    MY_API_KEY: "prod/ca01medirian01/credentials:api_key"    
+
+phases:
+  build:
+    commands:
+      - echo "Checking environment..."
+      - echo "The API URL is $MY_API_URI"
+      - echo "The API KEY is $MY_API_KEY"

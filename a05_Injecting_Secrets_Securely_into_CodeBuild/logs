@@ -1,0 +1,51 @@
+[Container] 2026/12/20 11:09:38.716220 Running on CodeBuild On-demand
+[Container] 2026/12/20 11:09:38.716230 Waiting for agent ping
+[Container] 2026/12/20 11:09:38.961313 Waiting for DOWNLOAD_SOURCE
+[Container] 2026/12/20 11:09:39.339319 Phase is DOWNLOAD_SOURCE
+[Container] 2026/12/20 11:09:39.342596 CODEBUILD_SRC_DIR=/codebuild/output/src4055162878/src
+[Container] 2026/12/20 11:09:39.342989 YAML location is /codebuild/readonly/buildspec.yml
+[Container] 2026/12/20 11:09:39.344632 Setting HTTP client timeout to higher timeout for S3 source
+[Container] 2026/12/20 11:09:39.345483 Processing environment variables
+[Container] 2026/12/20 11:09:39.353002 Decrypting parameter store environment variables
+[Container] 2026/12/20 11:09:39.412390 Setting HTTP client timeout to higher timeout for S3 source
+[Container] 2026/12/20 11:09:39.566918 No runtime version selected in buildspec.
+[Container] 2026/12/20 11:09:39.586486 Moving to directory /codebuild/output/src4055162878/src
+[Container] 2026/12/20 11:09:39.586520 Cache is not defined in the buildspec
+[Container] 2026/12/20 11:09:39.620542 Skip cache due to: no paths specified to be cached
+[Container] 2026/12/20 11:09:39.620784 Registering with agent
+[Container] 2026/12/20 11:09:39.651224 Phases found in YAML: 1
+[Container] 2026/12/20 11:09:39.651236  BUILD: 3 commands
+[Container] 2026/12/20 11:09:39.651444 Phase complete: DOWNLOAD_SOURCE State: SUCCEEDED
+[Container] 2026/12/20 11:09:39.651461 Phase context status code:  Message: 
+[Container] 2026/12/20 11:09:39.751182 Entering phase INSTALL
+[Container] 2026/12/20 11:09:39.788379 Phase complete: INSTALL State: SUCCEEDED
+[Container] 2026/12/20 11:09:39.788390 Phase context status code:  Message: 
+[Container] 2026/12/20 11:09:39.825466 Entering phase PRE_BUILD
+[Container] 2026/12/20 11:09:39.827730 Phase complete: PRE_BUILD State: SUCCEEDED
+[Container] 2026/12/20 11:09:39.827740 Phase context status code:  Message: 
+[Container] 2026/12/20 11:09:39.863089 Entering phase BUILD
+[Container] 2026/12/20 11:09:39.899316 Running command echo "Checking environment..."
+Checking environment...
+
+[Container] 2026/12/20 11:09:39.905696 Running command echo "The API URL is $MY_API_URI"
+The API URL is ***
+
+[Container] 2026/12/20 11:09:39.912065 Running command echo "The API KEY is $MY_API_KEY"
+The API KEY is ***
+
+[Container] 2026/12/20 11:09:39.918474 Phase complete: BUILD State: SUCCEEDED
+[Container] 2026/12/20 11:09:39.918489 Phase context status code:  Message: 
+[Container] 2026/12/20 11:09:39.955321 Entering phase POST_BUILD
+[Container] 2026/12/20 11:09:39.958044 Phase complete: POST_BUILD State: SUCCEEDED
+[Container] 2026/12/20 11:09:39.958055 Phase context status code:  Message: 
+[Container] 2026/12/20 11:09:40.007472 Set report auto-discover timeout to 5 seconds
+[Container] 2026/12/20 11:09:40.007533 Expanding base directory path:  .
+[Container] 2026/12/20 11:09:40.009465 Assembling file list
+[Container] 2026/12/20 11:09:40.009473 Expanding .
+[Container] 2026/12/20 11:09:40.011438 Expanding file paths for base directory .
+[Container] 2026/12/20 11:09:40.011445 Assembling file list
+[Container] 2026/12/20 11:09:40.011447 Expanding **/*
+[Container] 2026/12/20 11:09:40.014289 No matching auto-discover report paths found
+[Container] 2026/12/20 11:09:40.014299 Report auto-discover file discovery took 0.006827 seconds
+[Container] 2026/12/20 11:09:40.014306 Phase complete: UPLOAD_ARTIFACTS State: SUCCEEDED
+[Container] 2026/12/20 11:09:40.014309 Phase context status code:  Message: 

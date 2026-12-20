@@ -1,0 +1,22 @@
+// This policy allows an application, IAM user, or IAM role to retrieve existing configuration parameters and secrets, but not modify them.
+
+// IAM permissions policy.
+// It grants read access to parameters in AWS Systems Manager Parameter Store 
+// and secret values in AWS Secrets Manager.
+// The following statement allows read access to SSM parameters and Secrets Manager secrets.
+{
+  "Version": "2012-10-17", // Specifies the IAM policy language version, not the creation date.
+  "Statement": // Contains the permission rules. // Each statement defines a set of permissions for the IAM entity.
+  [
+    {
+      "Effect": "Allow", //Grants the specified permissions.
+      "Action": // Specifies the actions that are allowed.
+      [
+        "ssm:GetParameters", // Allows retrieving multiple named parameters from AWS Systems Manager Parameter Store.
+        "secretsmanager:GetSecretValue" // Allows retrieving stored secret values from AWS Secrets Manager.
+      ],
+      "Resource": "*" // Applies these permissions to all matching resources, rather than restricting them to specific ARNs.
+    }
+  ]
+}
+// Note: This policy does not grant permissions to create, update, or delete parameters or secrets. It is strictly for read-only access.
