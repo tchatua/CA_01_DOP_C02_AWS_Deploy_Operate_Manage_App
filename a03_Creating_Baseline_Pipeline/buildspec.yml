@@ -8,6 +8,6 @@ phases:
     commands:
       - echo "Starting the build phase..."
       - echo "<html><body><h1>Build Successful</h1></body></html>" > index.html
-artifacts:
+artifacts:  # Final block containing the build artifacts
   files:
     - index.html
